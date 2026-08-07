@@ -1,0 +1,4 @@
+interface:
+  display_name: "CVTE Git Commit"
+  short_description: "按系统软件规范生成并校验 Git Commit 信息"
+  default_prompt: "Use $write-cvte-git-commit to inspect my staged changes and draft a compliant Git commit message."
